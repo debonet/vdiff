@@ -1,0 +1,56 @@
+{
+  "name": "@vdiff",
+  "suites": [
+    {
+      "name": "root",
+      "directories": [
+        "modules/core/test",
+        "modules/vdiff/test",
+        "modules/vmerge/test",
+        "test"
+      ]
+    }
+  ],
+  "test_directories": [
+    "modules/core/test",
+    "modules/vdiff/test",
+    "modules/vmerge/test",
+    "test"
+  ],
+  "spec_directories": [
+    "modules/core/specs",
+    "modules/vdiff/specs",
+    "modules/vmerge/specs"
+  ],
+  "intent_directories": [
+    "intent"
+  ],
+  "guidance_directories": [
+    "guidance"
+  ],
+  "languages": [
+    "python"
+  ],
+  "read_directories": [
+    "."
+  ],
+  "ignored_directories": [
+    ".git",
+    "node_modules",
+    "tmp",
+    "dist",
+    "coverage"
+  ],
+  "coverage": {
+    "commands_before": [],
+    "source_directories": [
+      "modules/core",
+      "modules/vdiff",
+      "modules/vmerge"
+    ],
+    "review_file": "spec-coverage-review.md",
+    "runs": [{"name": "root", "directory": ".", "runner": "pytest"}]
+  },
+  "record_file": "test/interactive-passes.jsonl",
+  "implementation_identity_version": 1
+}

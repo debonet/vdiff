@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "id": "mod-ad866aed389291e6",
+  "evidence_fingerprint": "ad866aed389291e658f63e00d968d5d98bc69d3f7fb56f65f972936dfabaf6b9",
+  "disposition": "acted-upon",
+  "note": "Both commands share the terminal UI, diff engine, and tests. One directory module keeps those dependencies internal. Relocate the directory to modules/file-picker and update its entry points and test paths. No dependency cycles or unresolved dependencies were reported.",
+  "reviewed_at": "2026-12-29T18:59:49.234Z",
+  "intent_id": "m-vf2001",
+  "scope": {
+    "kind": "model-proposal:mod-ad866aed389291e6",
+    "affected_paths": [
+      "modules/visual-picker/cli.py",
+      "modules/visual-picker/comparison.py",
+      "modules/visual-picker/media.py",
+      "modules/visual-picker/picker.py",
+      "modules/visual-picker/render.py",
+      "modules/visual-picker/screen.py",
+      "modules/visual-picker/specs/visual-picker.md",
+      "modules/visual-picker/test/test_comparison.py",
+      "modules/visual-picker/test/test_media.py",
+      "modules/visual-picker/test/test_picker.py",
+      "modules/visual-picker/test/test_render.py"
+    ]
+  }
+}

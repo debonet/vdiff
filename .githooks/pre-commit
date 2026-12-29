@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+git_exec_path=$(git --exec-path)
+if [[ "$PATH" == "$git_exec_path:"* ]]; then
+    export PATH="${PATH#"$git_exec_path:"}"
+fi
+
+concord validate || exit 1

@@ -1,0 +1,224 @@
+{
+  "schema_version": 2,
+  "recommendation_id": "mod-c3860d36e838436e",
+  "project_fingerprint": "4d766f4387ed5f5798b904df8c43f9d16dc6c6ef95b7d8dc83a6a580c41cbc08",
+  "proposal": {
+    "schema_version": 2,
+    "project_fingerprint": "4d766f4387ed5f5798b904df8c43f9d16dc6c6ef95b7d8dc83a6a580c41cbc08",
+    "scope": null,
+    "modules": [
+      {
+        "id": "module-dd1b08a70e934919",
+        "name": "Core",
+        "purpose": "Provide shared file, comparison, and terminal services.",
+        "specification_ids": [
+          "s-vc3001",
+          "s-vc3002",
+          "s-vc3003",
+          "s-vc3004",
+          "s-vd1002",
+          "s-vd1003",
+          "s-vd1007",
+          "s-vd1008",
+          "s-vx1103",
+          "s-vx1105",
+          "s-vx1107",
+          "s-vx1110",
+          "s-vx1111",
+          "s-vx1112",
+          "s-vx1113"
+        ],
+        "implementation_ids": [
+          "#im-34b0ad3e",
+          "#im-9820ee46",
+          "#im-f040c102",
+          "#im-7ae70eb8",
+          "#im-8ab04f03",
+          "#im-99d8cc20",
+          "#im-c404fd4d",
+          "#im-d222bd93",
+          "#im-de09fe19",
+          "#im-00130967",
+          "#im-78c39fa5",
+          "#im-7cd8b3e6",
+          "#im-bb079919",
+          "#im-d81d3dcc",
+          "#im-babbe80e",
+          "#im-d899c427",
+          "#im-40ddd454",
+          "#im-49a660c4",
+          "#im-68b4214c",
+          "#im-6be0e6b3",
+          "#im-d688d7f9"
+        ],
+        "implementation_files": [
+          "modules/file-picker/core/picker_core/comparison.py",
+          "modules/file-picker/core/picker_core/media.py",
+          "modules/file-picker/core/picker_core/render.py",
+          "modules/file-picker/core/picker_core/screen.py",
+          "modules/file-picker/core/picker_core/terminal.py"
+        ],
+        "unit_test_ids": [
+          "#ut-vc3113",
+          "#ut-vd1201",
+          "#ut-vd1202",
+          "#ut-vd1203",
+          "#ut-vd1204",
+          "#ut-vd1205",
+          "#ut-vd1206",
+          "#ut-vd1207",
+          "#ut-vr2001",
+          "#ut-vr2002",
+          "#ut-vr2003",
+          "#ut-vr2004",
+          "#ut-vr2005",
+          "#ut-vr2006",
+          "#ut-vr2007",
+          "#ut-vr1001",
+          "#ut-vr1002",
+          "#ut-vr1003",
+          "#ut-vr1004",
+          "#ut-vr1005",
+          "#ut-vr1006",
+          "#ut-vr1007",
+          "#ut-vr1008",
+          "#ut-vc3114",
+          "#ut-vd2008",
+          "#ut-vc3111",
+          "#ut-vc3112",
+          "#ut-vc3115",
+          "#ut-vd2001",
+          "#ut-vd2007"
+        ],
+        "unit_test_files": [
+          "modules/file-picker/core/test/test_alignment.py",
+          "modules/file-picker/core/test/test_comparison.py",
+          "modules/file-picker/core/test/test_media.py",
+          "modules/file-picker/core/test/test_render.py",
+          "modules/file-picker/core/test/test_screen.py",
+          "modules/file-picker/core/test/test_terminal.py"
+        ],
+        "dependencies": [],
+        "directory": "modules/core"
+      },
+      {
+        "id": "module-abcd2ea0a093415d",
+        "name": "vmerge",
+        "purpose": "Assemble a live merge through line membership.",
+        "specification_ids": [
+          "s-vd1005",
+          "s-vd1006",
+          "s-vm1107",
+          "s-vm1108",
+          "s-vr3101",
+          "s-vr3102",
+          "s-vr3103",
+          "s-vr3104",
+          "s-vr3105",
+          "s-vr3106",
+          "s-vr3107",
+          "s-vr3108",
+          "s-vr3109",
+          "s-vr3110"
+        ],
+        "implementation_ids": [
+          "#im-4ce5a8e5",
+          "#im-2377f231",
+          "#im-77672042",
+          "#im-de61a66d"
+        ],
+        "implementation_files": [
+          "modules/file-picker/vmerge/merge_document.py",
+          "modules/file-picker/vmerge/vmerge_app.py"
+        ],
+        "unit_test_ids": [
+          "#ut-vm1001",
+          "#ut-vm1002",
+          "#ut-vm2001",
+          "#ut-vm2003",
+          "#ut-vmcan1",
+          "#ut-vmcmp1",
+          "#ut-vmemp1",
+          "#ut-vmvl01",
+          "#ut-vmwr01"
+        ],
+        "unit_test_files": [
+          "modules/file-picker/vmerge/test/test_vmerge.py"
+        ],
+        "dependencies": [
+          "module-dd1b08a70e934919"
+        ],
+        "directory": "modules/vmerge"
+      },
+      {
+        "id": "module-5ee2ae9e230e4c40",
+        "name": "vdiff",
+        "purpose": "Browse read-only file comparisons.",
+        "specification_ids": [
+          "s-vx1004",
+          "s-vx1101",
+          "s-vx1102",
+          "s-vx1104",
+          "s-vx1106",
+          "s-vx1108",
+          "s-vx1109",
+          "s-vx1114"
+        ],
+        "implementation_ids": [
+          "#im-6804ed4f",
+          "#im-ed3aacf2",
+          "#im-f436f4ef"
+        ],
+        "implementation_files": [
+          "modules/file-picker/vdiff/vdiff_app.py"
+        ],
+        "unit_test_ids": [
+          "#ut-vd2002",
+          "#ut-vd2003",
+          "#ut-vd2004",
+          "#ut-vd2005"
+        ],
+        "unit_test_files": [
+          "modules/file-picker/vdiff/test/test_vdiff.py"
+        ],
+        "dependencies": [
+          "module-dd1b08a70e934919"
+        ],
+        "directory": "modules/vdiff"
+      }
+    ],
+    "repository_boundary_recommendations": [
+      {
+        "module_id": "module-dd1b08a70e934919",
+        "kind": "directory",
+        "reason": "Keep the three approved modules in the same repository.",
+        "affected_dependencies": []
+      },
+      {
+        "module_id": "module-abcd2ea0a093415d",
+        "kind": "directory",
+        "reason": "Keep the three approved modules in the same repository.",
+        "affected_dependencies": []
+      },
+      {
+        "module_id": "module-5ee2ae9e230e4c40",
+        "kind": "directory",
+        "reason": "Keep the three approved modules in the same repository.",
+        "affected_dependencies": []
+      }
+    ],
+    "project_dependencies": [],
+    "integration_test_ids": [
+      "#it-vm2002",
+      "#it-vr3201"
+    ],
+    "unclassified_test_ids": [],
+    "unexamined_dependencies": [],
+    "reviewed_external_dependencies": [],
+    "remediation_tasks": [],
+    "cycle_resolution_plans": []
+  },
+  "completeness": "complete",
+  "validation_issues": [],
+  "submitted_at": "2026-12-29T19:40:01.142Z"
+}

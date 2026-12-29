@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "motives": {
+    "m-vd1001": {
+      "hash": "bdb3c682d71244e4ac1881f8093d5de8b420e10ce2168985c06b9fdba38bfded",
+      "status": "active"
+    },
+    "m-vf2001": {
+      "hash": "571796d850f2a07d6e7242d86bab45c805bf06310bac20139cd74bbd7e967e0b",
+      "status": "active"
+    },
+    "m-vm1001": {
+      "hash": "66f5b4aa0e9810d139b364ad008d5b38a375379ebdd8f3691bffea46468d47ca",
+      "status": "active"
+    },
+    "m-vr3001": {
+      "hash": "d358b22e6b13b213e323c88e818d9af6fa428d03748871c642f25a50a653ec65",
+      "status": "active"
+    },
+    "m-vr3002": {
+      "hash": "a7925bae4b274a7abb00042bcf09d8e0334405c4cd80adccfbeb9b1d34cb7020",
+      "status": "active"
+    },
+    "m-vr4200": {
+      "hash": "c692c35ce52bed133bd40ba5e413aa01eff71495acf52699a7c5a117514e918f",
+      "status": "active"
+    },
+    "m-vr5300": {
+      "hash": "fecc64ebf3b002a9f1b55d29797554d9bc955e5857d0291a8f6c9afa73715215",
+      "status": "active"
+    },
+    "m-vr5400": {
+      "hash": "21b8f9a0dbeaf57c5ee304cf2c57c55938a57452772d9b68b61ac53d8418ab42",
+      "status": "active"
+    },
+    "m-vr6500": {
+      "hash": "f11dbb26bc5689ab62322d598397d192bc104de2a8bd96772ec1c77a373080eb",
+      "status": "active"
+    },
+    "m-vr7600": {
+      "hash": "7c8329701120ab9de6a1e8b75817a0610869bc846269c77e08cba1ab1bb687d8",
+      "status": "active"
+    },
+    "m-vr7700": {
+      "hash": "440dcc06288f8a3d4b7ee7c74fe2f18fe8de73b0434f6d49a06adcc7a16e2a31",
+      "status": "active"
+    },
+    "m-vr7800": {
+      "hash": "6b7e39428e90b87a3a98d6cde9863931b5f9e6cf47c89b172943ba0bd8e47f54",
+      "status": "active"
+    },
+    "m-vr8900": {
+      "hash": "40d1b5daa12608d69fe2d1bf612ed552bcc96dffcff2eb67c93bfcaf26f1c87e",
+      "status": "active"
+    },
+    "m-vr8904": {
+      "hash": "530385b4327794f33389cee5ec303f3a8b750996fbc8c80bde769d277a1d0fc7",
+      "status": "active"
+    },
+    "m-vr8905": {
+      "hash": "c89f50779088392fcdadab0ac18314cc0b4582e03b11c9706cb12d7c20e7ab89",
+      "status": "active"
+    },
+    "m-vr8907": {
+      "hash": "b8ead14b96fc1e013684beeae49443d8c3b64b926aa35e1aac2631127f8048f2",
+      "status": "active"
+    },
+    "m-vr9100": {
+      "hash": "5aa7d30bc7fc98f1e48393ca12ad53233a6c1700a1e7a6ab4532ba4e07ea0b43",
+      "status": "active"
+    },
+    "m-vr9200": {
+      "hash": "997f121440547222ea14d05909db3cb5acc65d4144421f363990c006a5d1c0a2",
+      "status": "active"
+    },
+    "m-vr9201": {
+      "hash": "a3987c01dd2dbb1f01abe3509d5b8109828e4a92517dbfe7050e4ff06b0e7bca",
+      "status": "active"
+    },
+    "m-vr9204": {
+      "hash": "23959c927966afed902218642c7956437bdb6c718e0fc1091c98ed70256f63d5",
+      "status": "active"
+    },
+    "m-vr9208": {
+      "hash": "78ea5f96486d5e9d121cd6ec7836fd353f5561ef41976009ff84a1540dc2f2c2",
+      "status": "active"
+    },
+    "m-vr9300": {
+      "hash": "3058ea607baccda69cf64734f76d4c35ae5d07f41030f48696a221ba37dd60c4",
+      "status": "active"
+    },
+    "m-vr9302": {
+      "hash": "3ba4bdd5673d731b84b100b1ff26240ca58e6c28afc6e8c3b3a2e18a6efde365",
+      "status": "active"
+    },
+    "m-vr9400": {
+      "hash": "611b795ad3872da2b93da4fa0c1eb9a6cc474e97958e34b670f70ad38c0bdc34",
+      "status": "active"
+    },
+    "m-vr9402": {
+      "hash": "18eaa2bf6ffb2d25faac6384926ccb7ffcb067157ee71e6a971adc62f8fc4e16",
+      "status": "active"
+    },
+    "m-vx9500": {
+      "hash": "38c4d8ace9e6485b410cda9b75f914c864aeeed6c0a8acfffa72aa545c40c0b6",
+      "status": "active"
+    },
+    "m-vx9600": {
+      "hash": "1f9002fc3e78724937b007bd57e671bd210a20591b23a7763e219aafc300b1c2",
+      "status": "active"
+    }
+  }
+}

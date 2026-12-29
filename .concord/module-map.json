@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "modules": [
+    {
+      "id": "module-dd1b08a70e934919",
+      "name": "Core",
+      "purpose": "Provide shared file, comparison, and terminal services.",
+      "directory": "modules/core",
+      "source_files": [],
+      "dependencies": []
+    },
+    {
+      "id": "module-abcd2ea0a093415d",
+      "name": "vmerge",
+      "purpose": "Assemble a live merge through line membership.",
+      "directory": "modules/vmerge",
+      "source_files": [],
+      "dependencies": [
+        "module-dd1b08a70e934919"
+      ]
+    },
+    {
+      "id": "module-5ee2ae9e230e4c40",
+      "name": "vdiff",
+      "purpose": "Browse read-only file comparisons.",
+      "directory": "modules/vdiff",
+      "source_files": [],
+      "dependencies": [
+        "module-dd1b08a70e934919"
+      ]
+    }
+  ],
+  "reviewed_external_dependencies": [],
+  "pending_remediation": [],
+  "accepted_proposal_id": "mod-c3860d36e838436e",
+  "retired_modules": [
+    {
+      "id": "module-9b7a71a0d1d84487",
+      "name": "File Picker",
+      "retired_at": "2026-12-29T19:40:02.551Z"
+    }
+  ]
+}

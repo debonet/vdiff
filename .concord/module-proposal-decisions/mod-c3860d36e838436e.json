@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "id": "mod-c3860d36e838436e",
+  "evidence_fingerprint": "c3860d36e838436e5ce168d4ecab221c62439334fb30c9ee515803a83504feb1",
+  "disposition": "acted-upon",
+  "note": "The approved partition is Core, vmerge, and vdiff. Both commands depend on Core. The implementation, unit tests, and specifications are already split by module in staging; relocate each complete directory to its accepted root and update the entry points and test paths. No dependency cycles or unresolved dependency evidence were reported.",
+  "reviewed_at": "2026-12-29T19:40:01.756Z",
+  "intent_id": "m-vr3001",
+  "scope": {
+    "kind": "model-proposal:mod-c3860d36e838436e",
+    "affected_paths": [
+      "modules/file-picker/core/picker_core/comparison.py",
+      "modules/file-picker/core/picker_core/media.py",
+      "modules/file-picker/core/picker_core/render.py",
+      "modules/file-picker/core/picker_core/screen.py",
+      "modules/file-picker/core/picker_core/terminal.py",
+      "modules/file-picker/core/specs/core.md",
+      "modules/file-picker/core/test/test_alignment.py",
+      "modules/file-picker/core/test/test_comparison.py",
+      "modules/file-picker/core/test/test_media.py",
+      "modules/file-picker/core/test/test_render.py",
+      "modules/file-picker/core/test/test_screen.py",
+      "modules/file-picker/core/test/test_terminal.py",
+      "modules/file-picker/vdiff/specs/vdiff.md",
+      "modules/file-picker/vdiff/test/test_vdiff.py",
+      "modules/file-picker/vdiff/vdiff_app.py",
+      "modules/file-picker/vmerge/merge_document.py",
+      "modules/file-picker/vmerge/specs/vmerge.md",
+      "modules/file-picker/vmerge/test/test_vmerge.py",
+      "modules/file-picker/vmerge/vmerge_app.py",
+      "test/test_live_terminal.py"
+    ]
+  }
+}

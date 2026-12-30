@@ -1,0 +1,158 @@
+.Dd December 29, 2026
+.Dt VMERGE 1
+.Os
+.Sh NAME
+.Nm vmerge
+.Nd merge text files by selecting lines in an interactive terminal
+.Sh SYNOPSIS
+.Nm
+.Op Fl -
+.Ar file1 file2
+.Op Ar file ...
+.Nm
+.Fl h | Fl -help
+.Sh DESCRIPTION
+.Nm
+starts the live merge with the contents of the first file and compares it
+with the second file.
+The comparison panel starts with keyboard focus.
+You can select another input from the file list at any time.
+The next comparison uses the current merge and the newly selected input.
+.Pp
+The left number column refers to the live merge and the right column refers
+to the selected input.
+A checkmark shows that the row is included in the result.
+.Bl -tag -width "Shared lines"
+.It Shared lines
+Appear in the terminal's default colors and start checked.
+.It Removed lines
+Appear only in the live merge and start checked.
+Their checkmark and numbers are red.
+.It Added lines
+Appear only in the selected input and start unchecked.
+They are shown in green.
+.El
+.Pp
+Blue headings summarize runs of at least five consecutive rows of the same
+type.
+Toggling a heading changes inclusion for the whole run.
+With mouse support, click a row or heading to toggle it.
+When you exclude a row present only in the merge, it disappears from the
+comparison.
+Undo the edit or select an input containing that line to get it back.
+.Pp
+Press
+.Ic m
+to write the result to standard output and exit.
+The terminal interface remains interactive when standard output is redirected.
+Input files are left intact.
+The result preserves selected line bytes and inserts a newline when a line
+without one is followed by another selected line.
+.Pp
+Redirect output to a path distinct from every input.
+The shell truncates the destination before
+.Nm
+opens the input files.
+.Sh OPTIONS
+.Bl -tag -width "--help"
+.It Fl h , Fl -help
+Print usage and exit.
+.It Fl -
+End option parsing.
+Use this before filenames that start with a hyphen.
+.El
+.Sh KEYBOARD CONTROLS
+.Ss Global controls
+.Bl -tag -width "Ctrl-Z, u"
+.It Ic m
+Write the current merge to standard output and exit.
+.It Ic q , Ic Esc
+Cancel the merge and exit.
+A cancelled session emits no merge data.
+.It Ic p
+Toggle a plain preview of the live merge in the lower panel.
+Press again to return to comparison.
+.It Ic o
+Open a temporary snapshot of the current merge in the associated application.
+The snapshot uses the first input file's extension.
+.It Ic Ctrl-Z , Ic u
+Undo the last line or group edit.
+Undo history lasts for the session and survives input selection changes.
+.It Ic #
+Hide or show the line numbers in the comparison panel.
+.It Ic Tab
+Switch between comparison and the file list.
+Return from plain preview first.
+.El
+.Ss Comparison panel
+.Bl -tag -width "Page Up, Page Down"
+.It Ic Up , Ic Down
+Move by one displayed row.
+.It Ic "Page Up" , Ic "Page Down"
+Move by one panel height.
+.It Ic Left , Ic Right
+Move to the previous or next blue section heading.
+.It Ic Space
+Toggle inclusion of the active line or section.
+.It Ic Enter
+Expand or collapse the active blue section.
+.El
+.Ss File list
+.Bl -tag -width "Up, Down, Left, Right"
+.It Ic Up , Ic Left
+Compare with the previous input.
+.It Ic Down , Ic Right
+Compare with the next input.
+.El
+.Ss Plain preview
+.Bl -tag -width "Page Up, Page Down"
+.It Ic Up , Ic Down
+Scroll by one displayed row.
+.It Ic "Page Up" , Ic "Page Down"
+Scroll by one panel height.
+.El
+.Sh ENVIRONMENT
+.Bl -tag -width TERM_PROGRAM
+.It Ev TERM
+Selects terminal capabilities.
+An interactive terminal with a usable terminal type is required.
+The interface needs at least 40 columns and 12 rows.
+.It Ev COLORTERM , Ev TERM_PROGRAM
+Help detect truecolor support.
+.It Ev COLORFGBG
+Provides a background hint when the terminal cannot report its color.
+.El
+.Sh EXIT STATUS
+.Bl -tag -width 130
+.It 0
+The merge was written or help was displayed.
+.It 1
+The merge was cancelled or an input, terminal, or output error occurred.
+.It 2
+The command-line arguments were invalid.
+.It 130
+The session was interrupted with
+.Ic Ctrl-C .
+.El
+.Sh EXAMPLES
+Start with
+.Pa original.txt ,
+pick lines from
+.Pa revision.txt ,
+then press
+.Ic m
+to save to a separate file.
+.Bd -literal -offset indent
+vmerge original.txt revision.txt > merged.txt
+.Ed
+.Pp
+Select among multiple revisions while building one result.
+.Bd -literal -offset indent
+vmerge original.txt revision-a.txt revision-b.txt > merged.txt
+.Ed
+.Sh LIMITS
+Inputs must resolve to regular UTF-8 text files of at most 2,000,000 bytes
+each.
+.Sh SEE ALSO
+.Xr diff 1 ,
+.Xr vdiff 1

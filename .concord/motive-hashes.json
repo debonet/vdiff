@@ -108,6 +108,10 @@
     "m-vx9600": {
       "hash": "1f9002fc3e78724937b007bd57e671bd210a20591b23a7763e219aafc300b1c2",
       "status": "active"
+    },
+    "m-vx9700": {
+      "hash": "e6b759d1ad9d82a1ca3ca0c24fbf051fa550ea93d273e342952f6a5b64a72217",
+      "status": "active"
     }
   }
 }

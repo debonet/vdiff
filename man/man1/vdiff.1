@@ -1,0 +1,124 @@
+.Dd December 29, 2026
+.Dt VDIFF 1
+.Os
+.Sh NAME
+.Nm vdiff
+.Nd compare files in an interactive terminal
+.Sh SYNOPSIS
+.Nm
+.Op Fl -
+.Ar file1 file2
+.Op Ar file ...
+.Nm
+.Fl h | Fl -help
+.Sh DESCRIPTION
+.Nm
+shows a file list above a comparison panel.
+The first file is initially marked as the reference and the second is selected.
+The lower panel compares the reference with the selected file.
+Selecting the marked file previews that file by itself.
+.Pp
+With two files, the lower panel starts with keyboard focus.
+With more files, the file list starts with focus.
+You can select and mark any input file during the session.
+.Pp
+Text comparisons show line numbers on both sides, with red removals and
+green additions.
+A stronger accent marks changed words on paired lines.
+Changed sections start expanded and stretches of unchanged text start collapsed.
+Long lines wrap to the panel width.
+.Pp
+Binary previews show file sizes.
+When comparing two binary inputs, the size difference is the selected file's
+size minus the marked file's size.
+On macOS, supported images can be previewed or compared as images.
+.Pp
+The viewer leaves its inputs intact.
+.Sh OPTIONS
+.Bl -tag -width "--help"
+.It Fl h , Fl -help
+Print usage and exit.
+.It Fl -
+End option parsing.
+Use this before filenames that start with a hyphen.
+.El
+.Sh KEYBOARD CONTROLS
+.Ss Both panels
+.Bl -tag -width "Tab, o, Esc"
+.It Ic Tab
+Switch keyboard focus between the panels.
+.It Ic o
+Open the selected file in its associated application.
+.It Ic q , Ic Esc
+Close the viewer.
+.El
+.Ss File list
+.Bl -tag -width "Up, Down, Left, Right"
+.It Ic Up , Ic Left
+Select the previous input file.
+.It Ic Down , Ic Right
+Select the next input file.
+.It Ic Space , Ic m
+Mark the selected file as the reference.
+.It Ic Enter
+Close the viewer.
+.El
+.Ss Text comparison
+.Bl -tag -width "Page Up, Page Down"
+.It Ic Up , Ic Down
+Scroll by one displayed row, including wrapped rows.
+.It Ic "Page Up" , Ic "Page Down"
+Scroll by one panel height.
+.It Ic Left , Ic Right
+Move to the previous or next section heading.
+.It Ic Space , Ic Enter
+Expand or collapse the current section.
+.El
+.Ss Image comparison
+.Bl -tag -width "Left, Right"
+.It Ic Up , Ic Down
+Increase or decrease the displayed difference scale.
+.It Ic Left , Ic Right
+Switch between signed and absolute image differences.
+.El
+.Sh ENVIRONMENT
+.Bl -tag -width TERM_PROGRAM
+.It Ev TERM
+Selects terminal capabilities.
+An interactive terminal with a usable terminal type is required.
+The interface needs at least 40 columns and 12 rows.
+.It Ev COLORTERM , Ev TERM_PROGRAM
+Help detect truecolor support.
+.It Ev COLORFGBG
+Provides a background hint when the terminal cannot report its color.
+.El
+.Sh EXIT STATUS
+.Bl -tag -width 130
+.It 0
+The viewer closed normally or help was displayed.
+.It 1
+An input or terminal error prevented the viewer from running.
+.It 2
+The command-line arguments were invalid.
+.It 130
+The session was interrupted with
+.Ic Ctrl-C .
+.El
+.Sh EXAMPLES
+Compare a revised file with the original.
+.Bd -literal -offset indent
+vdiff original.txt revised.txt
+.Ed
+.Pp
+Browse several revisions using the same initial reference.
+.Bd -literal -offset indent
+vdiff original.txt revision-a.txt revision-b.txt
+.Ed
+.Sh LIMITS
+Text contents are limited to 2,000,000 bytes per file.
+Inputs must resolve to regular files.
+Binary size previews can show larger files.
+.Sh SEE ALSO
+.Xr cmp 1 ,
+.Xr diff 1 ,
+.Xr vmerge 1

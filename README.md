@@ -9,6 +9,8 @@ brew install debonet/tap/vdiff
 brew install debonet/tap/vmerge
 ```
 
+After installation, run `man vdiff` or `man vmerge` for the full command reference.
+
 From a source checkout, run the commands directly.
 
 ```sh

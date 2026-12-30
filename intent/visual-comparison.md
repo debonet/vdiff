@@ -139,3 +139,5 @@ Ah you mean "<-/-> goto section"
 {#m-vx9500} vdiff does not need the - and + at the start of the lines. That's redundant with the color.
 
 {#m-vx9600} great. Commit, push, and deploy as debonet/tap/vdiff and /vmerge
+
+{#m-vx9700} Add a full manpage for each, re-commit, push, deploy
